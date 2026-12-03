@@ -20,5 +20,6 @@
 (def p2
     (reduce2 * (map first (take 3 (reverse ranked)))))
 
+
 (print "Part 1: " p1)
 (print "Part 2: " p2)
